@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNMASK — See Beyond the Message</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a class="logo" href="#">UNMASK<span>.</span></a>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#checker">Message checker</a>
+            <a href="#safety">Stay safe</a>
+        </nav>
+        <a class="nav-button" href="#checker">Explore →</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">A NEW PERSPECTIVE ON DIGITAL SAFETY</span>
+                <h1>Not every message<br>deserves <em>your trust.</em></h1>
+                <p>
+                    Learn to recognise suspicious messages,
+                    understand digital red flags, and make
+                    smarter decisions online.
+                </p>
+                <a class="primary-button" href="#checker">Check a message <span>↗</span></a>
+                <div class="hero-note">A little awareness goes a long way.</div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-label">YOUR DIGITAL SPACE</div>
+                <div class="message-card">
+                    <div class="message-top">
+                        <span class="message-dot"></span>
+                        <span>UNKNOWN SENDER</span>
+                        <span class="message-time">JUST NOW</span>
+                    </div>
+                    <div class="message-body">
+                        <span class="warning-tag">UNEXPECTED MESSAGE</span>
+                        <h3>You've received a reward!</h3>
+                        <p>Congratulations! Claim your prize now before the offer expires.</p>
+                        <div class="fake-link">claim-your-reward.example</div>
+                    </div>
+                    <div class="message-footer">
+                        <span>⚠ Potential warning signs</span>
+                        <span>01 / 03</span>
+                    </div>
+                </div>
+                <div class="side-note">PAUSE. LOOK CLOSER. THINK.</div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <span class="eyebrow">WHY UNMASK EXISTS</span>
+            <h2>The internet moves fast.<br><em>Your decisions shouldn't.</em></h2>
+            <p>
+                UNMASK is a digital awareness project designed
+                to help people recognise possible online scams
+                and understand the warning signs behind them.
+            </p>
+        </section>
+
+        <section class="checker" id="checker">
+    <span class="eyebrow">THE UNMASK MESSAGE ANALYZER</span>
+    <h2>Something doesn't feel right?</h2>
+    <p>Paste a message below. We'll look for common warning signs.</p>
+
+    <div class="analyzer-box">
+        <textarea id="messageInput"
+            placeholder="Paste your suspicious message here..."></textarea>
+
+        <button class="primary-button" onclick="analyzeMessage()">
+            Analyze message ↗
+        </button>
+
+        <div id="result"></div>
+    </div>
+</section>
+
+        <section class="safety" id="safety">
+    <span class="eyebrow">A SIMPLE REMINDER</span>
+    <h2>Pause before you click.</h2>
+    <p>Think critically. Protect your information. Stay aware.</p>
+
+    <p>01 — Verify the sender through an official channel.</p>
+    <p>02 — Never share passwords or one-time codes.</p><p>03 — Avoid clicking unexpected links.</p>
+    </main>
+
+    <footer>
+        <a class="logo" href="#">UNMASK<span>.</span></a>
+        <p>See Beyond the Message.</p>
+        <p class="copyright">© 2026 UNMASK — A Digital Awareness Project</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
